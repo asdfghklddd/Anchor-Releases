@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-active-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anchor安可 — 把专注轻轻锚定在 iPhone 与 Mac 之间</title>
+  <meta name="description" content="Anchor安可是一款面向个人的 iPhone 与 Mac 跨设备任务状态同步与专注提醒工具，支持近场蓝牙、局域网与个人 iCloud 私有同步。" />
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang.js"></script>
+</head>
+<body
+  data-title-zh="Anchor安可 — 把专注轻轻锚定在 iPhone 与 Mac 之间"
+  data-title-en="Anchor — Focus, quietly anchored across iPhone and Mac"
+>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <div class="nav-wrap">
+    <header class="floating-nav">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="Anchor" width="30" height="30" />
+        <span data-lang="zh">Anchor安可</span>
+        <span data-lang="en">Anchor</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#workflow">
+          <span data-lang="zh">工作流</span>
+          <span data-lang="en">Flow</span>
+        </a>
+        <a href="#film">
+          <span data-lang="zh">短片</span>
+          <span data-lang="en">Film</span>
+        </a>
+        <a href="#features">
+          <span data-lang="zh">亮点</span>
+          <span data-lang="en">Craft</span>
+        </a>
+        <a href="#pets">
+          <span data-lang="zh">桌宠</span>
+          <span data-lang="en">Pets</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="zh">支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="zh">隐私</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+      </nav>
+      <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+    </header>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="status-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-lang="zh">iPhone &amp; Mac 原生协同 · TestFlight 内测中</span>
+          <span data-lang="en">Native iPhone &amp; Mac · TestFlight Beta</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-lang="zh">专注不必被切碎，<br /><span class="accent">把进度轻轻锚定。</span></span>
+          <span data-lang="en">Focus, <span class="accent">anchored.</span></span>
+        </h1>
+
+        <p class="hero-sub" data-lang="zh">
+          Anchor安可是一款面向个人的跨设备任务状态同步与专注提醒工具。无论你在 Mac 前深入推进，还是起身离开只带 iPhone，手头最关键的几件事始终安静、清晰地在手边。
+        </p>
+        <p class="hero-sub" data-lang="en">
+          A calm, local-first companion for iPhone and Mac. Keep your active goals, completion standards, and live progress gently in sync across your desk and pocket.
+        </p>
+
+        <div class="hero-cta">
+          <a id="hero-watch-btn" class="btn btn-primary" href="#film">
+            <span>▶</span>
+            <span data-lang="zh">观看 60 秒海港短片</span>
+            <span data-lang="en">Watch 60s Film</span>
+          </a>
+          <a class="btn btn-secondary" href="#workflow">
+            <span data-lang="zh">探索交互界面</span>
+            <span data-lang="en">Explore Screens</span>
+          </a>
+          <a class="btn btn-secondary" href="support.html">
+            <span data-lang="zh">上手指南</span>
+            <span data-lang="en">Support</span>
+          </a>
+        </div>
+
+        <div class="hero-stage reveal is-visible">
+          <img class="hero-pet-sticker left" src="media/pet-crab.svg" alt="" aria-hidden="true" />
+          <img class="hero-pet-sticker right" src="media/pet-jelly.svg" alt="" aria-hidden="true" />
+          <img
+            class="hero-mockup"
+            src="media/hero-devices.png"
+            alt="Anchor on macOS menu bar and landscape iPhone desk view"
+          />
+          <div class="hero-caption-strip">
+            <span>⚓️ <span data-lang="zh">Swift 原生打造</span><span data-lang="en">Built native in Swift</span></span>
+            <span>🔒 <span data-lang="zh">Curve25519 近场加密直连</span><span data-lang="en">Curve25519 Encrypted Link</span></span>
+            <span>☁️ <span data-lang="zh">个人 iCloud 私有同步</span><span data-lang="en">Private iCloud Sync</span></span>
+            <span>🛡️ <span data-lang="zh">零追踪 · 沙盒授权</span><span data-lang="en">Zero Trackers · Sandboxed</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 4-STEP WORKFLOW -->
+    <section id="workflow" class="section-block">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-lang="zh">交互预览 · Interactive Tour</span>
+          <span class="section-eyebrow" data-lang="en">Interactive Tour</span>
+          <h2 data-lang="zh">从投锚到归来，每一刻都恰到好处</h2>
+          <h2 data-lang="en">From dropping anchor to picking right back up</h2>
+          <p data-lang="zh">点击下方四个真实场景，体验 iPhone 竖屏、横屏桌台与离席回溯如何自然衔接。</p>
+          <p data-lang="en">Switch through four real moments — portrait overview, StandBy-inspired landscape desk, voice anchor, and calm return recap.</p>
+        </div>
+
+        <div class="workflow-shell reveal">
+          <div class="workflow-tabs" role="tablist">
+            <button
+              class="workflow-tab active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-src="media/screen-landscape.jpg"
+              data-orientation="landscape"
+            >
+              <div class="tab-head">
+                <span class="tab-dot cyan"></span>
+                <h3 data-lang="zh">01 横屏桌台模式</h3>
+                <h3 data-lang="en">01 Landscape Desk Mode</h3>
+              </div>
+              <p data-lang="zh">把 iPhone 横放在桌边：三色任务文件夹清楚呈现每条线的进展，像素海洋小宠在旁边安静陪伴。</p>
+              <p data-lang="en">Set your iPhone beside your Mac: color-coded folder tabs show live progress alongside your pixel ocean companion.</p>
+            </button>
+
+            <button
+              class="workflow-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="media/screen-anchor.jpg"
+              data-orientation="portrait"
+            >
+              <div class="tab-head">
+                <span class="tab-dot amber"></span>
+                <h3 data-lang="zh">02 语音口述 · 滑动投锚</h3>
+                <h3 data-lang="en">02 Voice &amp; Slide to Anchor</h3>
+              </div>
+              <p data-lang="zh">开始前先说清楚完成标准，自动拆成清晰步骤，向右一滑完成投锚，让注意力不被中途带偏。</p>
+              <p data-lang="en">Speak your completion standard before starting, break it into clear steps, and slide to drop anchor.</p>
+            </button>
+
+            <button
+              class="workflow-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="media/screen-home.jpg"
+              data-orientation="portrait"
+            >
+              <div class="tab-head">
+                <span class="tab-dot pink"></span>
+                <h3 data-lang="zh">03 竖屏进度时间线</h3>
+                <h3 data-lang="en">03 Portrait Live Timeline</h3>
+              </div>
+              <p data-lang="zh">正在推进、等待决策与已完成事项一目了然；走动或外出时掏出手机即可掌握全盘节奏。</p>
+              <p data-lang="en">Running, waiting, and completed tasks at a glance — check your momentum from your pocket anytime.</p>
+            </button>
+
+            <button
+              class="workflow-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-src="media/screen-return.jpg"
+              data-orientation="portrait"
+            >
+              <div class="tab-head">
+                <span class="tab-dot green"></span>
+                <h3 data-lang="zh">04 归来回溯页</h3>
+                <h3 data-lang="en">04 While You Were Away</h3>
+              </div>
+              <p data-lang="zh">起身倒杯水或开完会回来？用一页安静的变更回溯，3 秒把脑子重新接回现场。</p>
+              <p data-lang="en">Back from coffee or a meeting? A calm summary brings your context back in three seconds.</p>
+            </button>
+          </div>
+
+          <div class="device-stage">
+            <div id="workflow-bezel" class="phone-bezel is-landscape">
+              <div class="phone-screen-wrap">
+                <img
+                  id="workflow-screen"
+                  src="media/screen-landscape.jpg"
+                  alt="Anchor iOS screen preview"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 60s CINEMA FILM -->
+    <section id="film" class="cinema-section">
+      <div class="container">
+        <div class="cinema-card reveal">
+          <div class="section-header centered">
+            <span class="section-eyebrow" data-lang="zh">60 秒产品短片 · Harbor Edition</span>
+            <span class="section-eyebrow" data-lang="en">60-Second Film · Harbor Edition</span>
+            <h2 data-lang="zh">一分钟，看懂 Anchor安可 的节奏</h2>
+            <h2 data-lang="en">See Anchor in motion in 60 seconds</h2>
+            <p data-lang="zh">海港主题配乐与真实交互录屏，完整呈现从手机投锚到 Mac 顶部刘海协同的顺滑体验。</p>
+            <p data-lang="en">Real capture and harbor soundscape showing how iPhone and Mac stay gently in sync without breaking your flow.</p>
+          </div>
+
+          <div class="video-frame">
+            <video
+              id="promo-video"
+              poster="media/promo-poster.jpg"
+              preload="metadata"
+              playsinline
+            >
+              <source src="media/promo-film.mp4" type="video/mp4" />
+            </video>
+            <button id="promo-overlay" class="video-play-overlay" type="button" aria-label="Play 60s product film">
+              <span class="play-disc">
+                <span class="play-triangle"></span>
+              </span>
+              <span class="play-label">
+                <span data-lang="zh">点击播放 60 秒海港短片（有声）</span>
+                <span data-lang="en">Play 60s Harbor Film (with sound)</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO FEATURES -->
+    <section id="features" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-lang="zh">细节与工程 · Built with Craft</span>
+          <span class="section-eyebrow" data-lang="en">Built with Craft</span>
+          <h2 data-lang="zh">像原厂工具一样克制、可靠、隐私透明</h2>
+          <h2 data-lang="en">Quiet by design. Private by architecture.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Wide Autoplay Video Card -->
+          <article class="bento-card span-12 reveal">
+            <div>
+              <span class="bento-tag" data-lang="zh">跨端手势 · Seamless Handoff</span>
+              <span class="bento-tag" data-lang="en">Seamless Handoff</span>
+              <h3 data-lang="zh">手机轻轻一滑，Mac 立刻带你直达现场</h3>
+              <h3 data-lang="en">Swipe up on iPhone. Land right back on Mac.</h3>
+              <p data-lang="zh">
+                在手机横屏桌台上看到某条任务需要你确认？向上一推，通过近场加密连接直接唤起 Mac 上对应的工作上下文，告别在十几个窗口里来回翻找。
+              </p>
+              <p data-lang="en">
+                Spot an item waiting on you from your phone? Flick it upward to open the exact context on your paired Mac over your encrypted nearby link.
+              </p>
+            </div>
+            <div class="clip-frame">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="media/clip-swipe-poster.jpg"
+              >
+                <source src="media/clip-swipe-mac.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </article>
+
+          <!-- Interactive Mac Notch Island Card -->
+          <article class="bento-card dark-card reveal">
+            <div>
+              <span class="bento-tag" data-lang="zh">Mac 顶部刘海岛 · 试着悬停或点击</span>
+              <span class="bento-tag" data-lang="en">macOS Notch Island · Hover or Click</span>
+              <h3 data-lang="zh">零 Dock 占位，把提醒收进屏幕刘海</h3>
+              <h3 data-lang="en">Lives gently inside your MacBook notch</h3>
+              <p data-lang="zh">
+                没有多余的大窗口与 Dock 图标；鼠标移到顶部刘海或按下 <code class="kbd">⌃⌥A</code> 才会轻柔展开，退回鼠标立刻收起。
+              </p>
+              <p data-lang="en">
+                No Dock icon and no floating window clutter. Rest your pointer on the notch or press <code class="kbd">⌃⌥A</code> to peek.
+              </p>
+            </div>
+
+            <div class="notch-demo-stage">
+              <div class="notch-menubar">
+                <span> &nbsp;Anchor</span>
+                <span>23:14</span>
+              </div>
+              <button id="notch-island" class="notch-island" type="button" aria-label="Toggle interactive Mac notch demo">
+                <div class="notch-compact">
+                  <span>⚓️ Anchor</span>
+                  <span class="notch-dots">
+                    <i style="background:#F2A53A"></i>
+                    <i style="background:#10D7FF"></i>
+                    <i style="background:#ED72D7"></i>
+                  </span>
+                </div>
+                <div class="notch-expanded">
+                  <div class="notch-expanded-inner">
+                    <div class="notch-pill-row">
+                      <span>个人网站 · 自动部署</span>
+                      <span class="pill-state">等待确认</span>
+                    </div>
+                    <div class="notch-pill-row">
+                      <span>数据结构 · 红黑树删除</span>
+                      <span class="pill-state" style="color:#6CC487">已完成 ✓</span>
+                    </div>
+                  </div>
+                </div>
+              </button>
+              <span class="notch-hint" data-lang="zh">👆 悬停或点击上方黑色刘海体验展开效果</span>
+              <span class="notch-hint" data-lang="en">👆 Hover or click the black notch above to expand</span>
+            </div>
+          </article>
+
+          <!-- Encrypted Link & Privacy Card -->
+          <article class="bento-card reveal">
+            <div>
+              <span class="bento-tag" data-lang="zh">本地优先架构 · Local-First</span>
+              <span class="bento-tag" data-lang="en">Local-First Architecture</span>
+              <h3 data-lang="zh">蓝牙 + 局域网端到端加密，叠加个人 iCloud 私有库</h3>
+              <h3 data-lang="en">Encrypted nearby links + Private iCloud</h3>
+              <p data-lang="zh">
+                近场优先通过蓝牙与 Bonjour 点对点同步，离线期间的变更则保存在你自己的 Apple ID 私有 CloudKit 数据库中。不经开发者服务器、不埋统计 SDK。
+              </p>
+              <p data-lang="en">
+                Direct peer-to-peer sync over Bluetooth and Bonjour when nearby, backed by your own CloudKit Private Database for offline durability. Zero developer tracking servers.
+              </p>
+            </div>
+
+            <div class="link-diagram" aria-label="Encrypted sync path">
+              <div class="node-chip">iPhone</div>
+              <div class="link-beam"></div>
+              <div class="node-chip">Mac</div>
+            </div>
+
+            <div class="spec-pills">
+              <span class="spec-pill">CryptoKit · Curve25519</span>
+              <span class="spec-pill">ChaChaPoly</span>
+              <span class="spec-pill">Bonjour _anchor._tcp</span>
+              <span class="spec-pill">macOS App Sandbox</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PIXEL OCEAN DESK PETS -->
+    <section id="pets" class="section-block">
+      <div class="container">
+        <div class="pets-stage-card reveal">
+          <div>
+            <span class="section-eyebrow" data-lang="zh">桌面小彩蛋 · Desk Companions</span>
+            <span class="section-eyebrow" data-lang="en">Desk Companions</span>
+            <h2 style="margin:0 0 12px;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:var(--heading);letter-spacing:-0.03em;" data-lang="zh">
+              5 只像素海洋小宠，<br />陪你安静度过每个专注时段
+            </h2>
+            <h2 style="margin:0 0 12px;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:var(--heading);letter-spacing:-0.03em;" data-lang="en">
+              Five pixel ocean friends<br />keeping you company
+            </h2>
+            <p style="margin:0;color:var(--text-secondary);" data-lang="zh">
+              在 iPhone 横屏桌台上挑一只合眼缘的小家伙——它会随你的任务进展开心庆祝、打盹休息或轻轻提醒。现在就可以点选并戳一戳它们：
+            </p>
+            <p style="margin:0;color:var(--text-secondary);" data-lang="en">
+              Pick a tiny ocean companion for your landscape desk — they celebrate finished steps, nap while things run, and react when poked. Try them right here:
+            </p>
+
+            <div class="pet-selector-grid" role="group" aria-label="Choose a pixel pet">
+              <button class="pet-choice active" type="button" data-pet="crab">
+                <img src="media/pet-crab.svg" alt="Crab" />
+                <span data-lang="zh">小螃蟹</span>
+                <span data-lang="en">Crab</span>
+              </button>
+              <button class="pet-choice" type="button" data-pet="jelly">
+                <img src="media/pet-jelly.svg" alt="Jellyfish" />
+                <span data-lang="zh">小水母</span>
+                <span data-lang="en">Jelly</span>
+              </button>
+              <button class="pet-choice" type="button" data-pet="octopus">
+                <img src="media/pet-octopus.svg" alt="Octopus" />
+                <span data-lang="zh">小章鱼</span>
+                <span data-lang="en">Octopus</span>
+              </button>
+              <button class="pet-choice" type="button" data-pet="hermit">
+                <img src="media/pet-hermit.svg" alt="Hermit crab" />
+                <span data-lang="zh">寄居蟹</span>
+                <span data-lang="en">Hermit</span>
+              </button>
+              <button class="pet-choice" type="button" data-pet="squid">
+                <img src="media/pet-squid.svg" alt="Squid kid" />
+                <span data-lang="zh">鱿鱼仔</span>
+                <span data-lang="en">Squid</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pet-theater">
+            <div id="pet-speech" class="pet-speech">小螃蟹正在帮你的 Mac 盯着构建进度… 12/12 全通过 ✓</div>
+            <div class="pet-actor-row">
+              <img id="pet-actor" class="pet-actor" src="media/pet-crab.svg" alt="Interactive Anchor desk pet" />
+            </div>
+            <div class="pet-actions">
+              <button id="pet-poke-btn" class="poke-btn" type="button">
+                <span data-lang="zh">✨ 戳一戳小宠</span>
+                <span data-lang="en">✨ Poke Companion</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="container">
+      <div class="closing-cta reveal">
+        <img src="app-icon.png" alt="Anchor App Icon" width="68" height="68" />
+        <h2 data-lang="zh">为 iPhone 与 Mac 打造的轻量专注港湾</h2>
+        <h2 data-lang="en">A calmer harbor for iPhone and Mac</h2>
+        <p data-lang="zh">
+          支持 iOS 26.0+ 与 macOS 26.0+。内测体验、配对排查或任何建议，欢迎随时写信给我。
+        </p>
+        <p data-lang="en">
+          Built for iOS 26.0+ and macOS 26.0+. Questions, feedback, or TestFlight notes are always welcome.
+        </p>
+        <div class="hero-cta" style="margin-bottom:0;">
+          <a class="btn btn-primary" href="support.html">
+            <span data-lang="zh">查看技术支持与 FAQ</span>
+            <span data-lang="en">Read Support &amp; FAQ</span>
+          </a>
+          <a class="btn btn-secondary" href="privacy.html">
+            <span data-lang="zh">完整隐私政策</span>
+            <span data-lang="en">Privacy Policy</span>
+          </a>
+          <a class="btn btn-secondary" href="mailto:2720534324@qq.com">
+            <span>✉️ 2720534324@qq.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Anchor安可 · anchorapp.website</div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="zh">首页</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+        <a href="mailto:2720534324@qq.com">2720534324@qq.com</a>
+      </div>
+      <div class="icp-line">
+        <span>
+          <span data-lang="zh">App 备案号：</span>
+          <span data-lang="en">App ICP Filing: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号-4A</a>
+          <span data-lang="zh"> · 主体备案号：</span>
+          <span data-lang="en"> · ICP Subject: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

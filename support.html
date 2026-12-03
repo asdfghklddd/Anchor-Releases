@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-active-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 — Anchor安可</title>
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang.js"></script>
+</head>
+<body
+  data-title-zh="技术支持 — Anchor安可"
+  data-title-en="Support — Anchor"
+>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <div class="nav-wrap">
+    <header class="floating-nav">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="Anchor" width="30" height="30" />
+        <span data-lang="zh">Anchor安可</span>
+        <span data-lang="en">Anchor</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">
+          <span data-lang="zh">首页</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <a class="active" href="support.html">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+      </nav>
+      <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+    </header>
+  </div>
+
+  <main class="doc-page-main">
+    <div class="container">
+      <article class="doc-card">
+        <h1 data-lang="zh">Anchor安可 技术支持</h1>
+        <h1 data-lang="en">Anchor Support</h1>
+        <div class="doc-meta">
+          <span data-lang="zh">系统要求：iOS 26.0+ / macOS 26.0+ · 支持邮箱：<a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
+          <span data-lang="en">Requirements: iOS 26.0+ / macOS 26.0+ · Email: <a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
+        </div>
+
+        <div data-lang="zh">
+          <h2>快速上手</h2>
+          <ol>
+            <li>在 iPhone 与 Mac 上分别安装 Anchor安可，并确保两台设备开启蓝牙与 Wi-Fi。</li>
+            <li>启动 Anchor macOS 后，它会以<strong>顶部刘海岛 / 菜单栏</strong>形态运行；将鼠标移到屏幕顶部刘海区域（或按下快捷键 <code class="kbd">⌃⌥A</code>）即可展开。</li>
+            <li>点击刘海浮窗右上角齿轮按钮打开「设置」，按需授权本地会话目录；如未自动配对成功，可在设置页点击「配对码」在 iPhone 上输入 6 位配对码完成绑定。</li>
+            <li>如希望跨网络同步，确保两台设备登录同一 Apple ID 并开启 iCloud。</li>
+          </ol>
+
+          <h2>常见问题</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>打开 Anchor macOS 后，为什么 Dock 栏没有图标、也没有弹出大窗口？</summary>
+              <div class="faq-body">
+                Anchor macOS 是一款轻量化驻留工具，默认隐藏 Dock 图标以免打扰日常工作。启动后请看屏幕顶部中央刘海（或菜单栏状态区域），将鼠标悬停过去或按下 <code class="kbd">⌃⌥A</code> 即可展开浮窗，点击齿轮按钮即可打开设置窗口。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>iPhone 和 Mac 无法自动通过蓝牙配对怎么办？</summary>
+              <div class="faq-body">
+                请确认两台设备均已授予 Anchor <strong>蓝牙</strong> 与 <strong>本地网络</strong> 权限，且蓝牙开关处于开启状态。如果仍未自动连接，可以在 Mac 设置页的「连接」一栏点击获取 <strong>配对码</strong>，并在 iPhone 端输入配对码通过局域网完成验证配对。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>为什么 Mac 端需要手动点击授权文件夹？</summary>
+              <div class="faq-body">
+                Anchor macOS 严格遵循苹果 App Sandbox 安全规范，不会私自读取你的磁盘目录。只有在设置页点击连接按钮并通过系统文件选择器明确授权后，应用才会记住该目录的安全书签并读取任务状态。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>iCloud 同步没有马上更新怎么办？</summary>
+              <div class="faq-body">
+                请确认两台设备登录的是同一个 Apple ID，且系统设置中已开启 iCloud 权限。当设备在前台打开时，Anchor 会定期从你自己的 iCloud 私有数据库拉取并补齐离线期间的事件变更；所有本地事件均已安全保存，不会因网络波动丢失。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>如何清空本地任务记录与配对状态重新开始？</summary>
+              <div class="faq-body">
+                打开 Mac 或 iOS 端的「设置」，点击「重置本地数据」即可清空当前设备的本地状态与配对记忆。
+              </div>
+            </details>
+          </div>
+
+          <h2>联系开发者</h2>
+          <div class="callout">
+            如果以上说明未能解决你的问题，请将你的设备型号、系统版本（iOS / macOS）及问题描述发送至：<a href="mailto:2720534324@qq.com">2720534324@qq.com</a>，我们会尽快回复协助排查。
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <h2>Quick Start</h2>
+          <ol>
+            <li>Install Anchor on both your iPhone and Mac with Bluetooth and Wi-Fi enabled.</li>
+            <li>Anchor macOS runs as a <strong>notch / menu bar companion</strong>. Move your pointer to the top notch area or press <code class="kbd">⌃⌥A</code> to reveal it.</li>
+            <li>Click the gear button on the notch island to open <strong>Settings</strong>, authorize your local folders if needed, or generate a 6-digit pairing code to link your iPhone over the local network.</li>
+            <li>For remote continuity, ensure both devices are signed into the same Apple ID with iCloud enabled.</li>
+          </ol>
+
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Why is there no Dock icon or main window when I launch Anchor macOS?</summary>
+              <div class="faq-body">
+                Anchor macOS is intentionally designed as a lightweight top-edge companion without a Dock icon. Hover over the top notch / menu bar region or press <code class="kbd">⌃⌥A</code> to expand the island, then click the gear icon to open Settings.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>My iPhone and Mac did not pair automatically over Bluetooth.</summary>
+              <div class="faq-body">
+                Check that Bluetooth is turned on and that both <strong>Bluetooth</strong> and <strong>Local Network</strong> permissions are granted to Anchor in System Settings. You can also tap the <strong>Pairing Code</strong> button in Mac Settings and enter the 6-digit code on your iPhone.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why does Anchor macOS ask me to select folders manually?</summary>
+              <div class="faq-body">
+                Anchor macOS runs inside the macOS App Sandbox and cannot access arbitrary files on your Mac. Selecting folders via the system picker grants explicit read permission only to those locations.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What if iCloud sync takes a moment to update?</summary>
+              <div class="faq-body">
+                Verify that both devices use the same Apple ID with iCloud enabled. Anchor synchronizes via your CloudKit Private Database while either app is active, and local events are preserved safely if iCloud is temporarily offline.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do I reset local data and pairing state?</summary>
+              <div class="faq-body">
+                Open <strong>Settings</strong> on Mac or iOS and choose <strong>Reset Local Data</strong> to clear local cached state and device pairing records.
+              </div>
+            </details>
+          </div>
+
+          <h2>Contact Support</h2>
+          <div class="callout">
+            Still stuck? Email us at <a href="mailto:2720534324@qq.com">2720534324@qq.com</a> with your device model, iOS/macOS version, and a short description of the issue.
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Anchor安可 · anchorapp.website</div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="zh">首页</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+        <a href="mailto:2720534324@qq.com">2720534324@qq.com</a>
+      </div>
+      <div class="icp-line">
+        <span>
+          <span data-lang="zh">App 备案号：</span>
+          <span data-lang="en">App ICP Filing: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号-4A</a>
+          <span data-lang="zh"> · 主体备案号：</span>
+          <span data-lang="en"> · ICP Subject: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

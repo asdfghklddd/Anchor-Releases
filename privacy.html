@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-active-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — Anchor安可</title>
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang.js"></script>
+</head>
+<body
+  data-title-zh="隐私政策 — Anchor安可"
+  data-title-en="Privacy Policy — Anchor"
+>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <div class="nav-wrap">
+    <header class="floating-nav">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="Anchor" width="30" height="30" />
+        <span data-lang="zh">Anchor安可</span>
+        <span data-lang="en">Anchor</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">
+          <span data-lang="zh">首页</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <a class="active" href="privacy.html">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+      </nav>
+      <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+    </header>
+  </div>
+
+  <main class="doc-page-main">
+    <div class="container">
+      <article class="doc-card">
+        <h1 data-lang="zh">Anchor安可 隐私政策</h1>
+        <h1 data-lang="en">Anchor Privacy Policy</h1>
+        <div class="doc-meta">
+          <span data-lang="zh">生效日期：2026年11月24日 · 适用应用：Anchor安可（iOS &amp; macOS）</span>
+          <span data-lang="en">Effective Date: November 24, 2026 · Applies to: Anchor (iOS &amp; macOS)</span>
+        </div>
+
+        <div class="callout" data-lang="zh">
+          <strong>核心原则：</strong>Anchor安可采用「本地优先」架构设计。我们不设开发者统计或广告追踪服务器，不收集、不出售、也不向任何第三方共享你的个人数据。你的任务记录、语音输入与配对密钥均仅保留在你的个人设备及你自己的 iCloud 私有空间中。
+        </div>
+        <div class="callout" data-lang="en">
+          <strong>Core Principle:</strong> Anchor is built with a local-first architecture. We operate no analytics, advertising, or developer tracking servers, and we never collect, sell, or share your personal data. Your tasks, speech input, and pairing credentials remain on your own devices and inside your private iCloud container.
+        </div>
+
+        <div data-lang="zh">
+          <h2>1. 我们处理的信息与系统权限用途</h2>
+          <p>为实现 iPhone 与 Mac 之间的跨设备专注状态同步，Anchor安可仅在以下明确场景下申请并使用系统权限：</p>
+          <ul>
+            <li><strong>蓝牙（Bluetooth）：</strong>用于自动发现并配对你本人名下附近的 iPhone 与 Mac、检测近场距离，并在局域网不可用时通过加密信道安全同步任务状态。</li>
+            <li><strong>本地网络与 Bonjour（_anchor._tcp）：</strong>用于在同一局域网内建立点对点加密连接（基于 Apple CryptoKit 的 Curve25519 与 ChaChaPoly），在你的 iPhone 与 Mac 之间实时同步状态，不经过开发者服务器。</li>
+            <li><strong>麦克风与语音识别（Microphone &amp; Speech Recognition，仅 iOS）：</strong>仅当你在「新建任务」页面主动点击语音输入时，调用苹果系统框架将口述的完成标准转写为可编辑文字。音频与识别结果不会上传至任何开发者服务器。</li>
+            <li><strong>用户主动选择的本地文件夹（仅 macOS）：</strong>Anchor macOS 运行在苹果官方 App Sandbox（应用沙盒）内。仅当你在设置中通过系统文件选择器明确授权特定目录后，应用才通过安全作用域书签（Security-Scoped Bookmark）读取对应会话状态，不会扫描未授权目录或上传源码、凭证等无关文件。</li>
+          </ul>
+
+          <h2>2. iCloud（CloudKit 私有数据库）同步</h2>
+          <p>当你登录 Apple ID 并开启 iCloud 时，Anchor安可使用苹果官方的 CloudKit 私有数据库（容器标识：<code class="kbd">iCloud.com.andywang.anchor</code>）在你的设备间同步任务事件与状态索引。该私有数据库归属于你的个人 Apple ID，开发者无法读取、检索或导出其中存储的任何内容。</p>
+
+          <h2>3. 端侧摘要模型与可选接口密钥（仅 macOS，且由用户主动触发）</h2>
+          <p>macOS 版本支持按需下载端侧开源小模型（如 <code class="kbd">Qwen3.5-2B</code>）或配置可选摘要接口密钥：仅当你主动点击下载时，应用才会从 Hugging Face 公开仓库下载模型权重到你 Mac 本地存储并在离线状态下推理；如果你自愿填入自定义 API Key，该密钥仅保存在你 Mac 本地的苹果钥匙串（Keychain）中，相关请求由你的 Mac 直接发往对应服务端点；开发者既不会保存你的密钥，也无法接触你的请求内容。</p>
+
+          <h2>4. 信息共享与第三方 SDK</h2>
+          <p>Anchor安可不包含任何第三方广告 SDK、行为统计 SDK 或社交分享 SDK。除你的设备直接连接的 Apple 系统服务（iCloud、系统语音识别）或你在 macOS 端主动触发的模型权重下载 / 自行配置的接口端点外，应用不会将你的数据发送给任何第三方。</p>
+
+          <h2>5. 数据控制与删除</h2>
+          <ul>
+            <li>你可以在 Mac 或 iOS 的设置页随时点击「重置本地数据（Reset Local Data）」清除本机缓存与配对记录。</li>
+            <li>你可以在系统「设置 → Apple ID → iCloud」中关闭 Anchor安可 的 iCloud 同步或管理云端存储数据。</li>
+            <li>你可以随时在 iOS 或 macOS 的「系统设置 → 隐私与安全性」中撤销蓝牙、本地网络、麦克风或语音识别权限。</li>
+          </ul>
+
+          <h2>6. 未成年人隐私</h2>
+          <p>本应用面向个人生产力与效率管理场景，不会主动向未满适用法律规定年龄的儿童收集个人信息。</p>
+
+          <h2>7. 隐私政策更新与联系方式</h2>
+          <p>如果本隐私政策因功能迭代需要更新，我们将在本页面更新生效日期并说明变更内容。如对隐私保护有任何疑问，请联系开发者：<a href="mailto:2720534324@qq.com">2720534324@qq.com</a>。</p>
+        </div>
+
+        <div data-lang="en">
+          <h2>1. Information We Process &amp; System Permissions</h2>
+          <p>To keep task statuses in sync between your iPhone and Mac, Anchor requests system permissions solely for the following purposes:</p>
+          <ul>
+            <li><strong>Bluetooth:</strong> Used exclusively to pair your nearby iPhone and Mac, estimate proximity, and exchange encrypted task status updates when local network links are unavailable.</li>
+            <li><strong>Local Network &amp; Bonjour (_anchor._tcp):</strong> Used strictly for encrypted peer-to-peer communication (via Apple CryptoKit Curve25519 and ChaChaPoly) between your paired iPhone and Mac on the same network, without passing through any developer server.</li>
+            <li><strong>Microphone &amp; Speech Recognition (iOS):</strong> Used only when you actively initiate voice input on the New Work screen to transcribe your spoken completion standard into editable text via Apple system frameworks. Audio is never sent to developer servers.</li>
+            <li><strong>User-Selected Folders (macOS):</strong> Anchor macOS runs inside the macOS App Sandbox. Using Security-Scoped Bookmarks, it only reads folders that you explicitly choose and authorize in Settings, and never scans unauthorized directories.</li>
+          </ul>
+
+          <h2>2. iCloud (CloudKit Private Database) Sync</h2>
+          <p>When you are signed into an Apple ID with iCloud enabled, Anchor stores synchronized task events in Apple's CloudKit Private Database (<code class="kbd">iCloud.com.andywang.anchor</code>). Your private database belongs exclusively to your Apple ID; the developer has zero access to its contents.</p>
+
+          <h2>3. Optional On-Device Model Download &amp; API Keys (macOS, User-Initiated Only)</h2>
+          <p>Anchor macOS offers an optional on-device summary model (<code class="kbd">Qwen3.5-2B</code>) and an optional API key setting. Model weights are downloaded from Hugging Face only when you explicitly click Download and thereafter run locally on your Mac. If you choose to configure an API key, it is stored locally in your Apple Keychain and requests are sent directly from your Mac to the configured endpoint. The developer never collects, proxies, or accesses your keys or requests.</p>
+
+          <h2>4. Third-Party Sharing &amp; SDKs</h2>
+          <p>Anchor contains no third-party advertising, analytics, or tracking SDKs. No data is transmitted to external parties except Apple system services (iCloud and Apple Speech Recognition) or an optional macOS model download / endpoint explicitly initiated by you.</p>
+
+          <h2>5. Your Controls &amp; Data Deletion</h2>
+          <ul>
+            <li>Use <strong>Reset Local Data</strong> in Settings at any time to wipe local state and pairing records on your device.</li>
+            <li>Disable or manage iCloud data in your device's <strong>System Settings → Apple ID → iCloud</strong>.</li>
+            <li>Revoke Bluetooth, Local Network, Microphone, or Speech Recognition permissions anytime in <strong>System Settings → Privacy &amp; Security</strong>.</li>
+          </ul>
+
+          <h2>6. Children's Privacy</h2>
+          <p>Anchor is a personal productivity tool and does not knowingly collect personal information from children.</p>
+
+          <h2>7. Updates &amp; Contact</h2>
+          <p>If this policy changes, we will update the effective date above. For privacy questions or data inquiries, contact the developer at <a href="mailto:2720534324@qq.com">2720534324@qq.com</a>.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Anchor安可 · anchorapp.website</div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="zh">首页</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <a href="mailto:2720534324@qq.com">2720534324@qq.com</a>
+      </div>
+      <div class="icp-line">
+        <span>
+          <span data-lang="zh">App 备案号：</span>
+          <span data-lang="en">App ICP Filing: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号-4A</a>
+          <span data-lang="zh"> · 主体备案号：</span>
+          <span data-lang="en"> · ICP Subject: </span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备2026010162号</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
