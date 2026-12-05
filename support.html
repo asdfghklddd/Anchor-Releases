@@ -56,7 +56,7 @@
           <h2>快速上手</h2>
           <ol>
             <li>在 iPhone 与 Mac 上分别安装 Anchor安可，并确保两台设备开启蓝牙与 Wi-Fi。</li>
-            <li>启动 Anchor macOS 后，它会以<strong>顶部刘海岛 / 菜单栏</strong>形态运行；将鼠标移到屏幕顶部刘海区域（或按下快捷键 <code class="kbd">⌃⌥A</code>）即可展开。</li>
+            <li>启动 Anchor macOS 后，它会以<strong>屏幕顶部刘海浮窗（灵动岛）</strong>形态运行；将鼠标移到屏幕顶部刘海区域（或按下快捷键 <code class="kbd">⌃⌥A</code>）即可展开。</li>
             <li>点击刘海浮窗右上角齿轮按钮打开「设置」，按需授权本地会话目录；如未自动配对成功，可在设置页点击「配对码」在 iPhone 上输入 6 位配对码完成绑定。</li>
             <li>如希望跨网络同步，确保两台设备登录同一 Apple ID 并开启 iCloud。</li>
           </ol>
@@ -66,7 +66,7 @@
             <details class="faq-item" open>
               <summary>打开 Anchor macOS 后，为什么 Dock 栏没有图标、也没有弹出大窗口？</summary>
               <div class="faq-body">
-                Anchor macOS 是一款轻量化驻留工具，默认隐藏 Dock 图标以免打扰日常工作。启动后请看屏幕顶部中央刘海（或菜单栏状态区域），将鼠标悬停过去或按下 <code class="kbd">⌃⌥A</code> 即可展开浮窗，点击齿轮按钮即可打开设置窗口。
+                Anchor macOS 是一款轻量化驻留工具，默认隐藏 Dock 图标以免打扰日常工作。启动后请看屏幕顶部中央刘海（灵动岛），将鼠标悬停过去或按下 <code class="kbd">⌃⌥A</code> 即可展开浮窗，点击齿轮按钮即可打开设置窗口。
               </div>
             </details>
 
@@ -92,9 +92,16 @@
             </details>
 
             <details class="faq-item">
+              <summary>重装 App 或更换设备后，如何取消配对并重新连接？</summary>
+              <div class="faq-body">
+                在 iPhone 端进入「设置 → Mac 连接详情」，点击「忘记此 Mac（Forget This Mac）」；在 Mac 端打开「设置 → 连接」，点击「忘记已配对的 iPhone…（Forget Paired iPhone…）」。两端遗忘配对密钥后，即可通过 iCloud 自动重连或使用 6 位配对码重新配对。
+              </div>
+            </details>
+
+            <details class="faq-item">
               <summary>如何清空本地任务记录与配对状态重新开始？</summary>
               <div class="faq-body">
-                打开 Mac 或 iOS 端的「设置」，点击「重置本地数据」即可清空当前设备的本地状态与配对记忆。
+                打开 iPhone 端「设置」，点击「清除全部本地数据」或「忘记此 Mac」；在 Mac 端点击「忘记已配对的 iPhone…」并按需移除授权目录或 API 密钥，即可清空对应本地记录与配对信任。
               </div>
             </details>
           </div>
@@ -109,7 +116,7 @@
           <h2>Quick Start</h2>
           <ol>
             <li>Install Anchor on both your iPhone and Mac with Bluetooth and Wi-Fi enabled.</li>
-            <li>Anchor macOS runs as a <strong>notch / menu bar companion</strong>. Move your pointer to the top notch area or press <code class="kbd">⌃⌥A</code> to reveal it.</li>
+            <li>Anchor macOS runs as a <strong>top notch island</strong>. Move your pointer to the top notch area or press <code class="kbd">⌃⌥A</code> to reveal it.</li>
             <li>Click the gear button on the notch island to open <strong>Settings</strong>, authorize your local folders if needed, or generate a 6-digit pairing code to link your iPhone over the local network.</li>
             <li>For remote continuity, ensure both devices are signed into the same Apple ID with iCloud enabled.</li>
           </ol>
@@ -119,7 +126,7 @@
             <details class="faq-item" open>
               <summary>Why is there no Dock icon or main window when I launch Anchor macOS?</summary>
               <div class="faq-body">
-                Anchor macOS is intentionally designed as a lightweight top-edge companion without a Dock icon. Hover over the top notch / menu bar region or press <code class="kbd">⌃⌥A</code> to expand the island, then click the gear icon to open Settings.
+                Anchor macOS is intentionally designed as a lightweight top notch island without a Dock icon. Hover over the top notch area or press <code class="kbd">⌃⌥A</code> to expand the island, then click the gear icon to open Settings.
               </div>
             </details>
 
@@ -145,9 +152,16 @@
             </details>
 
             <details class="faq-item">
+              <summary>How do I unpair and re-pair after reinstalling or switching devices?</summary>
+              <div class="faq-body">
+                On iPhone, open <strong>Settings → Mac Connection</strong> and tap <strong>Forget This Mac</strong>. On Mac, open <strong>Settings → Connection</strong> and click <strong>Forget Paired iPhone…</strong>. Once forgotten, you can re-pair cleanly via iCloud or a 6-digit pairing code.
+              </div>
+            </details>
+
+            <details class="faq-item">
               <summary>How do I reset local data and pairing state?</summary>
               <div class="faq-body">
-                Open <strong>Settings</strong> on Mac or iOS and choose <strong>Reset Local Data</strong> to clear local cached state and device pairing records.
+                On iPhone, open <strong>Settings</strong> and choose <strong>Clear Everything</strong> or <strong>Forget This Mac</strong>. On Mac, click <strong>Forget Paired iPhone…</strong> and optionally remove folder access or your API key in Settings.
               </div>
             </details>
           </div>
