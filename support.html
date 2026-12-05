@@ -48,8 +48,8 @@
         <h1 data-lang="zh">Anchor安可 技术支持</h1>
         <h1 data-lang="en">Anchor Support</h1>
         <div class="doc-meta">
-          <span data-lang="zh">系统要求：iOS 26.0+ / macOS 26.0+ · 支持邮箱：<a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
-          <span data-lang="en">Requirements: iOS 26.0+ / macOS 26.0+ · Email: <a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
+          <span data-lang="zh">系统要求：iOS 26.0+ / macOS 26.0+（Apple Silicon） · 支持邮箱：<a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
+          <span data-lang="en">Requirements: iOS 26.0+ / macOS 26.0+ (Apple Silicon) · Email: <a href="mailto:2720534324@qq.com">2720534324@qq.com</a></span>
         </div>
 
         <div data-lang="zh">
@@ -95,6 +95,13 @@
               <summary>重装 App 或更换设备后，如何取消配对并重新连接？</summary>
               <div class="faq-body">
                 在 iPhone 端进入「设置 → Mac 连接详情」，点击「忘记此 Mac（Forget This Mac）」；在 Mac 端打开「设置 → 连接」，点击「忘记已配对的 iPhone…（Forget Paired iPhone…）」。两端遗忘配对密钥后，即可通过 iCloud 自动重连或使用 6 位配对码重新配对。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Mac 端离席回归摘要需要联网或手动下载大模型吗？</summary>
+              <div class="faq-body">
+                不需要。Anchor macOS 专为搭载 Apple Silicon 的 Mac 打造，优先使用系统自带的 <strong>Apple 智能（Foundation Models）</strong> 生成回归摘要，并在安装包内直接内置了离线开源模型 <strong>Qwen3.5-2B</strong>（MLX 架构）作为本地兜底，开箱即用、无需额外下载，也不依赖老款 Intel Mac。你可以在 Mac「设置 → 开源模型与组件许可」查看相关协议说明。
               </div>
             </details>
 
@@ -155,6 +162,13 @@
               <summary>How do I unpair and re-pair after reinstalling or switching devices?</summary>
               <div class="faq-body">
                 On iPhone, open <strong>Settings → Mac Connection</strong> and tap <strong>Forget This Mac</strong>. On Mac, open <strong>Settings → Connection</strong> and click <strong>Forget Paired iPhone…</strong>. Once forgotten, you can re-pair cleanly via iCloud or a 6-digit pairing code.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do Mac return recaps require an internet connection or a separate model download?</summary>
+              <div class="faq-body">
+                No. Anchor macOS is built for Apple Silicon Macs (macOS 26.0+) and prioritizes on-device <strong>Apple Intelligence</strong> for return recaps, with an offline <strong>Qwen3.5-2B</strong> MLX model bundled right inside the app as a ready-to-use fallback. Open-source notices are available anytime in Mac Settings.
               </div>
             </details>
 

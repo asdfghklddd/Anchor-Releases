@@ -48,8 +48,8 @@
         <h1 data-lang="zh">Anchor安可 隐私政策</h1>
         <h1 data-lang="en">Anchor Privacy Policy</h1>
         <div class="doc-meta">
-          <span data-lang="zh">生效日期：2026年11月24日 · 适用应用：Anchor安可（iOS &amp; macOS）</span>
-          <span data-lang="en">Effective Date: November 24, 2026 · Applies to: Anchor (iOS &amp; macOS)</span>
+          <span data-lang="zh">生效日期：2026年12月5日 · 适用应用：Anchor安可（iOS &amp; macOS）</span>
+          <span data-lang="en">Effective Date: December 5, 2026 · Applies to: Anchor (iOS &amp; macOS)</span>
         </div>
 
         <div class="callout" data-lang="zh">
@@ -73,19 +73,19 @@
           <p>当你登录 Apple ID 并开启 iCloud 时，Anchor安可使用苹果官方的 CloudKit 私有数据库（容器标识：<code class="kbd">iCloud.com.andywang.anchor</code>）在你的设备间同步任务目标、步骤状态、事件变更与对话进度摘要（Conversation Digest）。该私有数据库归属于你的个人 Apple ID，开发者无法读取、检索或导出其中存储的任何内容。</p>
 
           <h2>3. 端侧摘要模型与可选 DeepSeek 接口（仅 macOS，且由用户明确同意）</h2>
-          <p>macOS 版本支持按需下载端侧开源小模型（如 <code class="kbd">Qwen3.5-2B</code>）或可选配置 DeepSeek 回归摘要接口：</p>
+          <p>macOS 版本（面向 Apple Silicon 机型）优先调用设备自带的 <strong>Apple 智能（Foundation Models）</strong>，并在应用内直接封装开源端侧小模型 <code class="kbd">Qwen3.5-2B</code>（Apache-2.0 协议，基于 Apple MLX 架构离线推理）作为本地兜底，同时支持可选配置 DeepSeek 回归摘要接口：</p>
           <ul>
-            <li><strong>本地模型下载：</strong>仅当你主动点击下载时，应用才会从 Hugging Face 公开仓库下载模型权重到你 Mac 本地存储并在离线状态下推理。</li>
-            <li><strong>DeepSeek 接口（api.deepseek.com）：</strong>当你主动填入 DeepSeek API Key 并在弹窗中明确授权后，仅在本地端侧模型不可用时，应用才会从你的 Mac 直接向 <code class="kbd">api.deepseek.com</code> 发送任务标题、对话名称以及最近最多 5 轮你的提问和 AI 回复片段，以生成回归摘要。API Key 仅保存在你 Mac 本地的苹果钥匙串（Keychain）中，开发者既不会保存你的密钥，也无法接触你的请求内容。</li>
+            <li><strong>内置端侧模型与 Apple 智能（完全离线）：</strong>模型权重直接随 Anchor macOS 安装包分发并在你的 Mac 本机完成离线推理与摘要生成，无需联网下载模型权重，也不会向开发者或模型提供方传输对话内容。相关开源许可协议可在 macOS 应用「设置 → 开源模型与组件许可」中随时查看。</li>
+            <li><strong>DeepSeek 接口（api.deepseek.com）：</strong>当你主动填入 DeepSeek API Key 并在弹窗中明确授权后，仅在 Apple 智能与内置离线模型均不可用时，应用才会从你的 Mac 直接向 <code class="kbd">api.deepseek.com</code> 发送任务标题、对话名称以及最近最多 5 轮你的提问和 AI 回复片段，以生成回归摘要。API Key 仅保存在你 Mac 本地的苹果钥匙串（Keychain）中，开发者既不会保存你的密钥，也无法接触你的请求内容。</li>
           </ul>
 
           <h2>4. 信息共享与第三方 SDK</h2>
-          <p>Anchor安可不包含任何第三方广告 SDK、行为统计 SDK 或社交分享 SDK。除你的设备直接连接的 Apple 系统服务（iCloud、系统语音识别）或你在 macOS 端主动触发的模型权重下载、以及明确授权后由本机直连的 DeepSeek（<code class="kbd">api.deepseek.com</code>）外，应用不会将你的数据发送给任何第三方。</p>
+          <p>Anchor安可不包含任何第三方广告 SDK、行为统计 SDK 或社交分享 SDK。除你的设备直接连接的 Apple 系统服务（iCloud、系统语音识别与端侧 Apple 智能），以及你在明确授权后由本机直连的 DeepSeek（<code class="kbd">api.deepseek.com</code>）外，应用不会将你的数据发送给任何第三方。</p>
 
           <h2>5. 数据控制与删除</h2>
           <ul>
             <li><strong>iPhone 端：</strong>可在「设置」中点击「清除已投锚数据」或「清除全部本地数据」删除本机记录；在已连接 Mac 的详情页点击「忘记此 Mac（Forget This Mac）」清除本机保存的配对密钥。</li>
-            <li><strong>Mac 端：</strong>可在「设置 → 连接」点击「忘记已配对的 iPhone…（Forget Paired iPhone…）」清除配对密钥；可在「设置」中删除已下载的本地模型、清除保存的 DeepSeek API Key 或移除已授权的本地目录访问权限。</li>
+            <li><strong>Mac 端：</strong>可在「设置 → 连接」点击「忘记已配对的 iPhone…（Forget Paired iPhone…）」清除配对密钥；可在「设置」中查看内置开源模型许可、清除保存的 DeepSeek API Key 或移除已授权的本地目录访问权限。</li>
             <li>可在系统「设置 → Apple ID → iCloud」中关闭 Anchor安可 的 iCloud 同步或管理云端存储数据。</li>
             <li>可随时在 iOS 或 macOS 的「系统设置 → 隐私与安全性」中撤销蓝牙、本地网络、麦克风或语音识别权限。</li>
           </ul>
@@ -110,20 +110,20 @@
           <h2>2. iCloud (CloudKit Private Database) Sync</h2>
           <p>When you are signed into an Apple ID with iCloud enabled, Anchor stores synchronized task goals, step updates, events, and conversation digests in Apple's CloudKit Private Database (<code class="kbd">iCloud.com.andywang.anchor</code>). Your private database belongs exclusively to your Apple ID; the developer has zero access to its contents.</p>
 
-          <h2>3. Optional On-Device Model &amp; DeepSeek API (macOS, Explicit Consent Required)</h2>
-          <p>Anchor macOS offers an optional on-device summary model (<code class="kbd">Qwen3.5-2B</code>) and an optional DeepSeek return-recap API integration:</p>
+          <h2>3. On-Device Models &amp; Optional DeepSeek API (macOS, Explicit Consent Required)</h2>
+          <p>Anchor macOS (built natively for Apple Silicon) prioritizes on-device <strong>Apple Intelligence (Foundation Models)</strong>, includes the bundled open-source <code class="kbd">Qwen3.5-2B</code> model (Apache License 2.0, quantized for Apple MLX) directly inside the app bundle as an offline fallback, and offers an optional DeepSeek return-recap API integration:</p>
           <ul>
-            <li><strong>On-device model download:</strong> Model weights are downloaded from Hugging Face only when you explicitly click Download and thereafter run locally on your Mac.</li>
-            <li><strong>DeepSeek API (<code class="kbd">api.deepseek.com</code>):</strong> If you choose to enter a DeepSeek API key and confirm explicit consent in the prompt, and when on-device models are unavailable, your Mac sends the task title, conversation title, and up to the last 5 user prompts and AI replies directly to <code class="kbd">api.deepseek.com</code> to generate a return recap. Your key is stored locally in Apple Keychain; the developer never collects, proxies, or accesses your key or requests.</li>
+            <li><strong>Bundled offline model &amp; Apple Intelligence:</strong> Model weights ship directly inside the Anchor macOS app bundle and run 100% locally on Apple Silicon without downloading weights over the network or sending prompts to external servers. Full open-source notices are viewable anytime in macOS Settings.</li>
+            <li><strong>DeepSeek API (<code class="kbd">api.deepseek.com</code>):</strong> If you choose to enter a DeepSeek API key and confirm explicit consent in the prompt, and only when both Apple Intelligence and the bundled offline model are unavailable, your Mac sends the task title, conversation title, and up to the last 5 user prompts and AI replies directly to <code class="kbd">api.deepseek.com</code> to generate a return recap. Your key is stored locally in Apple Keychain; the developer never collects, proxies, or accesses your key or requests.</li>
           </ul>
 
           <h2>4. Third-Party Sharing &amp; SDKs</h2>
-          <p>Anchor contains no third-party advertising, analytics, or tracking SDKs. No data is transmitted to external parties except Apple system services (iCloud and Apple Speech Recognition), user-initiated on-device model downloads, or direct requests to DeepSeek (<code class="kbd">api.deepseek.com</code>) after your explicit consent.</p>
+          <p>Anchor contains no third-party advertising, analytics, or tracking SDKs. No data is transmitted to external parties except Apple system services (iCloud, Apple Speech Recognition, and on-device Apple Intelligence), or direct requests to DeepSeek (<code class="kbd">api.deepseek.com</code>) after your explicit consent.</p>
 
           <h2>5. Your Controls &amp; Data Deletion</h2>
           <ul>
             <li><strong>On iPhone:</strong> Use <strong>Clear Anchored Data</strong> or <strong>Clear Everything</strong> in Settings to delete local data, or choose <strong>Forget This Mac</strong> on the connected Mac detail screen to remove the saved pairing key.</li>
-            <li><strong>On Mac:</strong> Choose <strong>Forget Paired iPhone…</strong> in Settings to remove the saved pairing key; delete downloaded local models, clear your DeepSeek API key, or revoke authorized folder access anytime in Settings.</li>
+            <li><strong>On Mac:</strong> Choose <strong>Forget Paired iPhone…</strong> in Settings to remove the saved pairing key; review bundled open-source notices, clear your DeepSeek API key, or revoke authorized folder access anytime in Settings.</li>
             <li>Disable or manage iCloud data in your device's <strong>System Settings → Apple ID → iCloud</strong>.</li>
             <li>Revoke Bluetooth, Local Network, Microphone, or Speech Recognition permissions anytime in <strong>System Settings → Privacy &amp; Security</strong>.</li>
           </ul>
