@@ -1330,13 +1330,220 @@ details.faq-item .faq-body {
   padding-top: 14px;
   border-top: 1px solid var(--border);
   font-size: 0.82rem;
+  text-align: center;
+}
+
+/* App Store Overview & Product Positioning */
+.overview-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.appstore-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 30px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.appstore-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.appstore-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(16, 42, 76, 0.16);
+  flex-shrink: 0;
+}
+
+.appstore-meta {
+  flex: 1;
+  min-width: 240px;
+}
+
+.appstore-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+}
+
+.appstore-meta h3 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--heading);
+}
+
+.appstore-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.appstore-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.appstore-promo {
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.appstore-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appstore-lead p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.positioning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.positioning-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.positioning-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 750;
+  color: var(--heading);
+  letter-spacing: -0.015em;
+}
+
+.positioning-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.boundary-card {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.boundary-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 750;
+  color: var(--heading);
+}
+
+.boundary-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.boundary-list li {
+  font-size: 0.93rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.feature-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pillar-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pillar-card h3 {
+  margin: 0;
+  font-size: 1.06rem;
+  font-weight: 750;
+  color: var(--heading);
+}
+
+.pillar-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.agents-strip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.agents-strip-label {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--heading);
 }
 
 /* Responsive */
 @media (max-width: 900px) {
   .workflow-shell,
   .bento-card.span-12,
-  .pets-stage-card {
+  .pets-stage-card,
+  .positioning-grid,
+  .feature-pillars-grid {
     grid-template-columns: 1fr;
   }
 
