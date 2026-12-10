@@ -9,20 +9,21 @@
 
 ## 下载安装 · Download
 
-### macOS 版（独立公证 DMG）
+### macOS 版（独立公证 DMG / TestFlight）
 
 - **最新版下载**：前往本仓库右侧 **[Releases](../../releases/latest)** 下载 `Anchor-macOS-*.dmg`
 - **系统要求**：macOS 26.0 或以上（Apple Silicon）
+- **轻量安装与按需下载模型**：自 Build 9 起，应用安装包精简至约 40 MB；本地 `Qwen3.5-2B` 端侧模型改为在「设置」中按需一键下载（自动支持镜像切换）并在独立位置跨版本保留，后续更新只需覆盖几十 MB 的主程序，无需反复重下大模型。
 - **安装方式**：
   1. 双击打开 `.dmg` 镜像，将 `Anchor macOS.app` 拖入右侧 `Applications`（应用程序）文件夹；
   2. 安装包已经过 Apple Developer ID 签名与官方公证（Notarized），可直接在「应用程序」中双击打开；
   3. 启动后它会在屏幕顶部**刘海 / 菜单栏**常驻（不占 Dock 图标），鼠标移到屏幕顶部中央或按 `⌃⌥A` 即可展开浮窗，点击右上角齿轮按钮打开「设置」。
 
-### iPhone 版（TestFlight 公开测试）
+### iPhone / Mac 版（TestFlight 公开测试）
 
 - **TestFlight 公开邀请链接**：https://testflight.apple.com/join/jAFdKaxs
-- **系统要求**：iOS 26.0 或以上
-- **加入步骤**：在 iPhone 上先安装 Apple 官方 **TestFlight** App，再打开上方链接即可一键安装 **Anchor安可**。
+- **系统要求**：iOS 26.0+ / macOS 26.0+
+- **加入步骤**：在 iPhone 或 Mac 上安装 Apple 官方 **TestFlight** App，再打开上方链接即可一键安装或直接覆盖更新 **Anchor安可**（无需先卸载旧版本）。
 
 ---
 
